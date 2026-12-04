@@ -13,12 +13,10 @@
       "company": "Layoff due to position elimination",
       "companyLocation": "Omaha, NE, US",
       "details": [
-        "Upskilling on React, Tailwind CSS, and Netlify",
-        "Staying up-to-date on .NET releases",
-        "Building a data-driven résumé website/PDF generator in React",
-        "Building a Linktree-like landing website in React",
-        "Maintaining numerous personal projects written in C# and Javascript",
-        "Exploring Blazor, .NET Aspire, Go, and Rust"
+        "Studied modern frontend development using React, Tailwind CSS, and Netlify through personal projects, including a data-driven résumé website/PDF generator and a Linktree-like landing website",
+        "Maintained open source projects written in C#, ensuring they work on the latest .NET releases",
+        "Used Advent of Code as an opportunity to update my C++ knowledge by solving puzzles in C++26",
+        "Explored Blazor, .NET Aspire, Go, and Rust"
       ],
       "endDate": "Present",
       "startDate": "12/2024",
@@ -28,9 +26,9 @@
       "company": "Nearform",
       "companyLocation": "Tramore, Co. Waterford, IE",
       "details": [
-        "Modernized legacy ASP.NET applications to modern .NET with MudBlazor, hosted on Azure",
+        "Modernized legacy ASP.NET applications to modern .NET with MudBlazor hosted on Azure",
         "Operated as US technical contact for offshore development team",
-        "Led the migration of Android and iOS mobile applications from Xamarin to .NET MAUI",
+        "Led the migration of cross-platform (Android and iOS) mobile applications from Xamarin to .NET MAUI",
         "Migrated from on-prem IdentityServer to cloud-hosted Microsoft Entra ID (Azure B2C)",
         "Upskilled on Node.js and Fastify"
       ],
@@ -44,11 +42,13 @@
       "details": [
         "Oversaw development of in-house softphones used both internally and by vendor call centers",
         "Coordinated releases and task assignments for the softphone team",
-        "Spearheaded the effort to implement CI/CD across all applications within the contact center organization",
+        "Improved deployment efficiency by leading the implementation CI/CD across all applications within the contact center organization, resulting in the actual deployment process shrinking from hours to minutes",
         "Mentored developers on WPF development, API architecture, CI/CD, and the Genesys platform",
         "Developed internal and external APIs in .NET",
         "Assisted with IBM watsonx AI functionality and IBM Cloud application hosting",
-        "Built and deployed numerous supporting APIs used by IVRs"
+        "Built and deployed numerous supporting APIs used by IVRs",
+        "Conducted code reviews to ensure standards and best practice compliance",
+        "Pushed for thorough software testing to ensure quality, through unit testing and automated API testing"
       ],
       "endDate": "6/2023",
       "startDate": "7/2018",
@@ -61,9 +61,10 @@
         "Served as development team lead dedicated to a multi-billion dollar retail client",
         "Scheduled projects for the development team",
         "Represented the development team on internal and client meetings",
-        "Owned the effort to replace a critical piece of our platform with a highly available Spring Boot service using RabbitMQ",
+        "Owned the effort to rearchitect a critical piece of our platform with a highly available Spring Boot service using RabbitMQ",
         "Mentored developers on PHP, Java, Spring Boot, and proprietary internal platforms",
         "Authored development policies and standards for the team",
+        "Conducted code reviews to ensure standards and best practice compliance",
         "Built voice call notification applications, backend services, libraries, and internal tools in Java and PHP"
       ],
       "endDate": "7/2018",
@@ -224,7 +225,7 @@
       "name": "Personal Traits"
     }
   ],
-  "summary": "Highly experienced software developer with over 20 years of experience, seeking a people/project management or senior-level engineering role with opportunities for mentoring, career growth, and professional development. Adept at tailoring communication to a wide array of audiences.",
+  "summary": "Highly experienced software developer 20+ years of experience in designing, developing, and implementing desktop applications and websites. Skilled in many programming languages, including C#, Java, Python, and PHP. Demonstrated ability to work independently, tailor communications to a wide array of audiences, and lead other developers. Seeking a people/project management or senior-level engineering role with opportunities for mentoring, career growth, and professional development",
   "antiAI": false,
   "volunteering": [
     {
