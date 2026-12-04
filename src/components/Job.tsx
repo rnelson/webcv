@@ -15,10 +15,10 @@ const Job = (job: JobDetails) => {
     return (
         <div className="job pb-3 lg:pb-2 pt-2">
             <div className="grid grid-cols-1 lg:grid-cols-12 lg:gap-4">
-                <div className="lg:col-span-12 font-normal text-zinc-950 dark:text-zinc-300 dark:font-light text-lg/[0.5] lg:text-2xl/[0.5] lg:pt-2">
+                <div className="lg:col-span-12 font-normal text-zinc-950 dark:text-zinc-300 dark:font-light text-lg lg:text-2xl/[0.5] lg:pt-2">
                     {job.title}
                 </div>
-                <div className="lg:col-span-12 font-medium text-zinc-900 dark:text-zinc-400 pt-2 lg:pt-0 lg:mt-[-0.25rem]">
+                <div className="lg:col-span-12 font-medium text-zinc-900 dark:text-zinc-400 lg:pt-0 lg:mt-[-0.25rem]">
                     {job.company}
                 </div>
                 <div className="lg:col-span-2 font-normal text-zinc-900 dark:text-zinc-400 lg:mt-[-0.75rem]">
