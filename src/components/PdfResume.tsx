@@ -37,7 +37,7 @@ const PdfStyle = StyleSheet.create({
         marginLeft: 10,
         marginRight: 10,
         fontFamily: ["Helvetica", "Open Sans", "ABeeZee", "Times-Roman"],
-        fontSize: 11,
+        fontSize: 10,
         fontWeight: "normal",
         lineHeight: 1.2,
     },
