@@ -315,6 +315,7 @@ const PdfResume = () => {
                                 <View>
                                     <Text>
                                         <Text style={[PdfStyle.bold]}>{school.school}</Text>
+                                        <Text> ({school.startYear}-{school.endYear})</Text>
                                     </Text>
                                     <Text>{school.degree}</Text>
                                     <Text>
