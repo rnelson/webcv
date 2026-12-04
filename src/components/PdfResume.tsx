@@ -6,7 +6,7 @@ import {Fragment} from "react";
 import {SchoolDetails, SchoolList} from "./Education.tsx";
 import {MembershipList, OrganizationChildDetails} from "./Memberships.tsx";
 import {VolunteerList} from "./Volunteering.tsx";
-import certifications, {CertificationDetails} from "./Certifications.tsx";
+import {CertificationDetails} from "./Certifications.tsx";
 
 const data = Data();
 const certifications = data.certifications;
