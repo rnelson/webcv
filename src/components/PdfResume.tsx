@@ -6,8 +6,10 @@ import {Fragment} from "react";
 import {SchoolDetails, SchoolList} from "./Education.tsx";
 import {MembershipList, OrganizationChildDetails} from "./Memberships.tsx";
 import {VolunteerList} from "./Volunteering.tsx";
+import certifications, {CertificationDetails} from "./Certifications.tsx";
 
 const data = Data();
+const certifications = data.certifications;
 const person = data.person;
 const skills = data.skills as SkillList;
 const jobs = data.jobs as JobList;
@@ -325,6 +327,25 @@ const PdfResume = () => {
                                             )
                                         }
                                     </Text>
+                                </View>
+                                <View style={[PdfStyle.spacing]} />
+                            </Fragment>
+                        )
+                    }
+                </View>
+
+                <View>
+                    <Text style={[PdfStyle.sectionHeader]}>Certifications</Text>
+                    <View>
+                        <Image src="/black.png" style={[PdfStyle.horizontalBar]}/>
+                    </View>
+
+                    {
+                        certifications.certifications.map((cert: CertificationDetails) =>
+                            <Fragment key={cert.name}>
+                                <View>
+                                    <Text style={[PdfStyle.bold]}>{cert.name}</Text>
+                                    <Text>{cert.organization} ({cert.date})</Text>
                                 </View>
                                 <View style={[PdfStyle.spacing]} />
                             </Fragment>

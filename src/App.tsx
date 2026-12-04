@@ -9,6 +9,7 @@ import Education from "./components/Education.tsx";
 import Memberships from "./components/Memberships.tsx";
 import ForkMe from "./components/ForkMe.tsx";
 import Volunteering from "./components/Volunteering.tsx";
+import Certifications from "./components/Certifications.tsx";
 
 const Resume = (data: CVData) => {
     return (
@@ -17,6 +18,7 @@ const Resume = (data: CVData) => {
             <Skills {...data.skills} />
             <Experience {...data.jobs} />
             <Education {...data.schools} />
+            <Certifications {...data.certifications} />
             <Memberships {...data.memberships} />
             <Volunteering {...data.volunteering} />
             <Contact {...data} />

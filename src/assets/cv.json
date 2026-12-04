@@ -1,4 +1,11 @@
 ﻿{
+  "certifications": [
+    {
+      "name": "Foundational C# with Microsoft",
+      "organization": "freeCodeCamp",
+      "date": "12/2024"
+    }
+  ],
   "education": [
     {
       "degree": "Bachelor of Science, Computer Science",

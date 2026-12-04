@@ -4,8 +4,10 @@ import {SkillDetails, SkillList} from "./components/Skill.tsx";
 import {SchoolDetails, SchoolList} from "./components/Education.tsx";
 import {MembershipList, OrganizationDetails} from "./components/Memberships.tsx";
 import {VolunteerList} from "./components/Volunteering.tsx";
+import {CertificationDetails, CertificationList} from "./components/Certifications.tsx";
 
 export interface CVData {
+    certifications: CertificationList,
     jobs: JobList,
     memberships: MembershipList,
     person: PersonData,
@@ -41,6 +43,7 @@ export interface PersonData {
 
 const Data = () => {
     return {
+        certifications: {certifications: [...cvJson.certifications as CertificationDetails[]]},
         jobs: {jobs: [...cvJson.jobs as JobDetails[]]},
         memberships: {organizations: [...cvJson.memberships as OrganizationDetails[]]},
         person: {...cvJson.person as PersonData, links: {...cvJson.person.links as LinkData}},
