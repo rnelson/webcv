@@ -20,8 +20,8 @@ const Header = (data: CVData) => {
                         alt={`Profile picture of ${person.name}`} />
                 </div>
             )}
-            <div className="grid grid-cols-1 ml-30 mr-30 mt-2 mb-2">
-                <div className="col-start-1 col-span-4 md:col-start-2 md:col-span-2 flex justify-center text-md/[1.6] lg:text-xl/[1.6] font-light">{data.summary}</div>
+            <div className="grid grid-cols-1 ml-3 mr-3 lg:ml-30 lg:mr-30 mt-2 mb-2">
+                <div className="flex justify-center text-md/[1.6] lg:text-xl/[1.6] font-light">{data.summary}</div>
             </div>
         </header>
     )
