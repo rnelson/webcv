@@ -1,6 +1,11 @@
 ﻿{
   "certifications": [
     {
+      "name": "A+",
+      "organization": "CompTIA",
+      "date": "2002"
+    },
+    {
       "name": "Foundational C# with Microsoft",
       "organization": "freeCodeCamp",
       "date": "12/2024"
