@@ -29,6 +29,6 @@
     "@types/react-dom": "^19.3.0",
     "globals": "^17.15.0",
     "typescript": "^7.0.2",
-    "vite": "^8.4.1"
+    "vite": "^8.4.2"
   }
 }
